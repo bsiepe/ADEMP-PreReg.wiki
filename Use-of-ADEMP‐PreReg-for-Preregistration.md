@@ -1,0 +1,1 @@
+1. Kloft, M., Siepe, B. S., & Heck, D. W. (2024, October 25). The Interval Truth Model: A Consensus Model for Continuous Bounded Interval Responses. https://doi.org/10.31234/osf.io/dzvw2. ([Preregistration Link](https://osf.io/nd5wg))
