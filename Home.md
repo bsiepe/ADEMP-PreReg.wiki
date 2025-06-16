@@ -1,10 +1,21 @@
-Welcome to the ADEMP-PreReg wiki! In this wiki, we will collect articles that have used ADEMP-PreReg (or parts of it) to pre-register and/or report simulation studies.
+Welcome to the ADEMP-PreReg wiki! In this wiki, we will collect articles that have used ADEMP-PreReg (or parts of it) to pre-register and/or report simulation studies. We also provide a short (and likely incomplete) list of other preregistered simulation studies that did not use our template. 
 
 # Use of ADEMP-PreReg for Preregistration
 
 1. Kloft, M., Siepe, B. S., & Heck, D. W. (2024, October 25). The Interval Truth Model: A Consensus Model for Continuous Bounded Interval Responses. https://doi.org/10.31234/osf.io/dzvw2. ([Preregistration Link](https://osf.io/nd5wg))
 
-2. Berens, F., & Hedges, L. (2025, May 28). Preregistering outcome-family-quotas to account for  multiple testing while maintaining statistical power. ([Preregistration Link](https://doi.org/10.17605/OSF.IO/WBE7H))
+2. Berens, F., & Hedges, L. (2025, May 28). Preregistering outcome-family-quotas to account for multiple testing while maintaining statistical power. ([Preregistration Link](https://doi.org/10.17605/OSF.IO/WBE7H))
 
-3. Muddiman, R., Boland, F., Wallace, E., Fahey, T., Perez, T., Aiello Battan, F.I., Wei, L., Walsh, M., & Moriarty, F. (2025, June 10). Evaluating methods to quantify the effect of deprescribing a medication on patient clinical
-outcomes using a simulation study. ([Preregistration Link](https://doi.org/10.17605/OSF.IO/HQCG2))
+3. Muddiman, R., Boland, F., Wallace, E., Fahey, T., Perez, T., Aiello Battan, F.I., Wei, L., Walsh, M., & Moriarty, F. (2025, June 10). Evaluating methods to quantify the effect of deprescribing a medication on patient clinical outcomes using a simulation study. ([Preregistration Link](https://doi.org/10.17605/OSF.IO/HQCG2))
+
+4. Siepe, B. S., Kloft, M., Zhang, Y., Petersen, F., Bringmann, L. F., & Heck, D. W. (2025, April 28). Using features of dynamic networks to guide treatment selection and outcome prediction: The central role of uncertainty. https://doi.org/10.31234/osf.io/2c8xf_v1. ([Preregistration Link](https://osf.io/a96dt))
+
+5. Williams, C., Yang, Y., Warton, D. I., & Nakagawa, S. (2025). Modelling approaches for meta-analyses with dependent effect sizes in ecology and evolution: A simulation study. https://doi.org/10.32942/X2RW6P. 
+
+# Other Preregistered Simulation studies
+* Kipruto, E., & Sauerbrei, W. (2022). Comparison of variable selection procedures and investigation of the role of shrinkage in linear regression-protocol of a simulation study in low-dimensional data. PloS One, 17(10), e0271240. https://doi.org/10.1371/journal.pone.0271240 (Protocol Paper)
+* Vanier, A., Leroy, M., & Hardouin, J. B. (2022). Toward a rigorous assessment of the statistical performances of methods to estimate the Minimal Important Difference of Patient-Reported Outcomes: A protocol for a large-scale simulation study. Methods, 204, 396-409. https://doi.org/10.1016/j.ymeth.2022.02.006 (Protocol Paper)
+* Klinglmüller, F., Fellinger, T., König, F., Friede, T., Hooker, A. C., Heinzl, H., ... & Ristl, R. (2023). A neutral comparison of statistical methods for time-to-event analyses under non-proportional hazards. arXiv preprint arXiv:2310.05622. https://doi.org/10.48550/arXiv.2310.05622
+* Ullmann, T., Heinze, G., Hafermann, L., Schilhart-Wallisch, C., Dunkler, D., & TG2 of the STRATOS initiative. (2024). Evaluating variable selection methods for multivariable regression models: A simulation study protocol. Plos one, 19(8), e0308543. https://doi.org/10.1371/journal.pone.0308543 (Protocol Paper)
+* Kohnert, E., & Kreutz, C. (2025). Computational study protocol: leveraging synthetic data to validate a benchmark study for differential abundance tests for 16s microbiome sequencing data. F1000Research, 13, 1180. https://doi.org/10.12688/f1000research.155230.2 (Protocol Paper)
+
