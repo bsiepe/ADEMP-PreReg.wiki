@@ -12,6 +12,8 @@ Welcome to the ADEMP-PreReg wiki! In this wiki, we will collect articles that ha
 
 5. Williams, C., Yang, Y., Warton, D. I., & Nakagawa, S. (2025). Modelling approaches for meta-analyses with dependent effect sizes in ecology and evolution: A simulation study. https://doi.org/10.32942/X2RW6P. 
 
+6. Kankaanpää, R. (2025, December 2). Systematic Measurement Error in the Intervention Outcome. https://doi.org/10.31234/osf.io/4xez2_v1
+
 # Other Preregistered Simulation Studies
 * Kipruto, E., & Sauerbrei, W. (2022). Comparison of variable selection procedures and investigation of the role of shrinkage in linear regression-protocol of a simulation study in low-dimensional data. PloS One, 17(10), e0271240. https://doi.org/10.1371/journal.pone.0271240 (Protocol Paper)
 * Vanier, A., Leroy, M., & Hardouin, J. B. (2022). Toward a rigorous assessment of the statistical performances of methods to estimate the Minimal Important Difference of Patient-Reported Outcomes: A protocol for a large-scale simulation study. Methods, 204, 396-409. https://doi.org/10.1016/j.ymeth.2022.02.006 (Protocol Paper)
