@@ -1,4 +1,4 @@
-Welcome to the ADEMP-PreReg wiki! In this wiki, we will collect articles that have used ADEMP-PreReg (or parts of it) to pre-register and/or report simulation studies. We also provide a short (and likely incomplete) list of other preregistered simulation studies that did not use our template. 
+Welcome to the ADEMP-PreReg wiki! In this wiki, we will collect articles that have used ADEMP-PreReg (or parts of it) to pre-register and/or report simulation studies. We also provide a short (and likely incomplete) list of other preregistered simulation studies that did not use our template, and a list of journals that (to our knowledge) accept Registered Reports for simulation studies. 
 
 # Use of ADEMP-PreReg for Preregistration
 
@@ -24,3 +24,8 @@ Welcome to the ADEMP-PreReg wiki! In this wiki, we will collect articles that ha
 * Kohnert, E., & Kreutz, C. (2025). Computational study protocol: leveraging synthetic data to validate a benchmark study for differential abundance tests for 16s microbiome sequencing data. F1000Research, 13, 1180. https://doi.org/10.12688/f1000research.155230.2 (Protocol Paper)
 * Guassi Moreira, J. F., Block, J., Cruz, A. M., Enders, C. K., & Montoya, A. K. (2023). Registered Replication Report and Extension of Maas & Hox (2005), Sufficient Sample Sizes for Multilevel Models. https://doi.org/10.31234/osf.io/fk8jz (Registered Report)
 * Hoessly, L., Frossard, J., Schwab, S., Chammartin, F., Leichtle, A., Schreiber, P. W., ... & with the Swiss Transplant Cohort Study (STCS). (2025). Comparing variable and feature selection strategies for prediction-protocol of a simulation study in low-dimensional transplantation data. PloS one, 20(8), e0328696. https://doi.org/10.1371/journal.pone.0328696 (Protocol Paper)
+
+# Journals that accept Registered Reports for Simulation Studies
+* Advances in Methods and Practices in Psychological Science
+* Behavior Research Methods
+* British Journal of Mathematical and Statistical Psychology
