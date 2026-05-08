@@ -16,6 +16,8 @@ Welcome to the ADEMP-PreReg wiki! In this wiki, we will collect articles that ha
 
 7. Medcalf, E., Turner, R. M., Espinoza, D., Zhu, L., & Bell, K. J. (2025). Evaluating missing outcome data methods for the analysis of the MEL-SELF trial of patient-led surveillance for early-stage melanoma: A simulation study. Contemporary Clinical Trials, 108186. https://doi.org/10.1016/j.cct.2025.108186
 
+8. Hagitte, L. & Brandmaier, A. M.  (2026). SEMi-Complete by Design: A Monte Carlo simulation to assess Measurement Invariance in Moderated Nonlinear Factor Analysis and SEM-Trees. https://doi.org/10.5281/zenodo.19891930
+
 # Other Preregistered Simulation Studies
 * Kipruto, E., & Sauerbrei, W. (2022). Comparison of variable selection procedures and investigation of the role of shrinkage in linear regression-protocol of a simulation study in low-dimensional data. PloS One, 17(10), e0271240. https://doi.org/10.1371/journal.pone.0271240 (Protocol Paper)
 * Vanier, A., Leroy, M., & Hardouin, J. B. (2022). Toward a rigorous assessment of the statistical performances of methods to estimate the Minimal Important Difference of Patient-Reported Outcomes: A protocol for a large-scale simulation study. Methods, 204, 396-409. https://doi.org/10.1016/j.ymeth.2022.02.006 (Protocol Paper)
