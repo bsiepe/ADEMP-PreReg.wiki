@@ -30,6 +30,7 @@ Welcome to the ADEMP-PreReg wiki! In this wiki, we will collect articles that ha
 * Kohnert, E., & Kreutz, C. (2025). Computational study protocol: leveraging synthetic data to validate a benchmark study for differential abundance tests for 16s microbiome sequencing data. F1000Research, 13, 1180. https://doi.org/10.12688/f1000research.155230.2 (Protocol Paper)
 * Guassi Moreira, J. F., Block, J., Cruz, A. M., Enders, C. K., & Montoya, A. K. (2023). Registered Replication Report and Extension of Maas & Hox (2005), Sufficient Sample Sizes for Multilevel Models. https://doi.org/10.31234/osf.io/fk8jz (Registered Report)
 * Hoessly, L., Frossard, J., Schwab, S., Chammartin, F., Leichtle, A., Schreiber, P. W., ... & with the Swiss Transplant Cohort Study (STCS). (2025). Comparing variable and feature selection strategies for prediction-protocol of a simulation study in low-dimensional transplantation data. PloS one, 20(8), e0328696. https://doi.org/10.1371/journal.pone.0328696 (Protocol Paper)
+* Fossum, J. L., Montoya, A. K., & Anderson, S. F. How Does Model (Mis)Specification Affect Statistical Power, Type I Error Rate, and Parameter Bias in Moderated Mediation? A Registered Report. Advances in Methods and Practices in Psychological Science. https://doi.org/10.1177_25152459261432211 (Registered Report)
 
 # Journals that accept Registered Reports for Simulation Studies
 * Advances in Methods and Practices in Psychological Science
