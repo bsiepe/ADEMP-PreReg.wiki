@@ -31,6 +31,7 @@ Welcome to the ADEMP-PreReg wiki! In this wiki, we will collect articles that ha
 * Guassi Moreira, J. F., Block, J., Cruz, A. M., Enders, C. K., & Montoya, A. K. (2023). Registered Replication Report and Extension of Maas & Hox (2005), Sufficient Sample Sizes for Multilevel Models. https://doi.org/10.31234/osf.io/fk8jz (Registered Report)
 * Hoessly, L., Frossard, J., Schwab, S., Chammartin, F., Leichtle, A., Schreiber, P. W., ... & with the Swiss Transplant Cohort Study (STCS). (2025). Comparing variable and feature selection strategies for prediction-protocol of a simulation study in low-dimensional transplantation data. PloS one, 20(8), e0328696. https://doi.org/10.1371/journal.pone.0328696 (Protocol Paper)
 * Fossum, J. L., Montoya, A. K., & Anderson, S. F. How Does Model (Mis)Specification Affect Statistical Power, Type I Error Rate, and Parameter Bias in Moderated Mediation? A Registered Report. Advances in Methods and Practices in Psychological Science. https://doi.org/10.1177_25152459261432211 (Registered Report)
+* Ullmann, T., Heinze, G., Kammer, M., & Dunkler, D. (2026). A preregistered simulation study provided evidence on the appropriate use of data-driven variable selection in descriptive multivariable regression modeling. Journal of Clinical Epidemiology, 199, 112423. https://doi.org/10.1016/j.jclinepi.2026.112423
 
 # Journals that accept Registered Reports for Simulation Studies
 * Advances in Methods and Practices in Psychological Science
